@@ -71,6 +71,15 @@ Aucune donnée n'est envoyée nulle part : pas de télémétrie, pas de serveur.
 lequel tu cliques (ou la page de tab si l'option du bouton PDF est activée). L'application ne charge que le lien
 que tu lui donnes.
 
+## Avertissement
+
+Ce projet a été entièrement généré par une intelligence artificielle (Claude, développé par Anthropic) à la
+demande de son éditeur, qui l'a publié tel quel. Il n'a pas été testé sur toutes les pages ni dans tous les
+environnements et peut contenir des erreurs. Il est fourni « en l'état », sans aucune garantie, et tu l'utilises
+à tes propres risques. L'éditeur du dépôt n'est responsable ni du fonctionnement du programme, ni des dommages
+éventuels, ni de l'usage qui en est fait. Chaque utilisateur est seul responsable du respect des conditions
+d'utilisation des sites visités et du droit d'auteur.
+
 ## Licence
 
 [GNU AGPL-3.0](LICENSE). L'aperçu de l'application utilise PyMuPDF, lui-même sous AGPL-3.0 (ou licence commerciale).
