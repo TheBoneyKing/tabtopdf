@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>TabToPDF</title>
+  <style id="pagecss"></style>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <aside id="side">
+    <h1>TabToPDF</h1>
+    <p class="sub">Mise en page de la tab</p>
+
+    <div class="field"><label for="title">Titre</label><input id="title" type="text"></div>
+    <div class="field"><label for="artist">Artiste</label><input id="artist" type="text"></div>
+
+    <fieldset>
+      <legend>Format</legend>
+      <div class="grid">
+        <label for="font">Police</label><select id="font"></select>
+        <label for="size">Taille (pt)</label><select id="size"></select>
+        <label for="cols">Colonnes</label><select id="cols"></select>
+        <label for="paper">Papier</label><select id="paper"></select>
+        <label for="orient">Orientation</label><select id="orient"></select>
+        <label for="margin">Marges</label><select id="margin"></select>
+        <label for="spacing">Interligne</label><select id="spacing"></select>
+        <label for="chordColor">Couleur accords</label><select id="chordColor"></select>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="bold"> Accords en gras</label>
+        <label><input type="checkbox" id="pnum"> N° de page</label>
+        <label><input type="checkbox" id="divider"> Trait entre colonnes</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bouton PDF du site (option)</legend>
+      <div class="checks">
+        <label><input type="checkbox" id="hijack"> Ouvrir TabToPDF au clic sur le bouton PDF du site</label>
+        <label><input type="checkbox" id="autoDl"> Télécharger directement (sans aperçu)</label>
+      </div>
+    </fieldset>
+
+    <div class="zoombar">
+      <span>Aperçu</span>
+      <button id="zout" type="button">−</button>
+      <span id="zval">100%</span>
+      <button id="zin" type="button">+</button>
+      <button id="zfit" type="button">Ajuster</button>
+    </div>
+
+    <div id="info"></div>
+    <button id="dl" class="accent" type="button">Télécharger le PDF</button>
+    <button id="print" type="button">Boîte d'impression…</button>
+    <div id="status"></div>
+  </aside>
+
+  <main id="main">
+    <div id="msg" hidden></div>
+    <div id="pages"></div>
+  </main>
+
+  <script src="layout.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>

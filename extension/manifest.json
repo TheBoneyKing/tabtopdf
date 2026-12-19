@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "TabToPDF",
+  "version": "1.1.0",
+  "description": "Met en page la tablature de l'onglet courant et l'exporte en PDF.",
+  "permissions": ["activeTab", "scripting", "storage", "debugger"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://tabs.ultimate-guitar.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "action": {
+    "default_title": "TabToPDF : mettre en page cette tab en PDF",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

@@ -1,0 +1,25 @@
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.exe
+.venv/
+venv/
+
+# Reglages et sorties locales
+.tabtopdf.json
+*.pdf
+TabsPDF/
+
+# Editeurs / systeme
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Tests / node
+node_modules/
+*.log
